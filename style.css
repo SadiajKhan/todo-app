@@ -1,0 +1,56 @@
+/* BODY STYLING */
+
+body{
+background-color: burlywood;
+}
+
+/* HEADING STYLING */
+
+h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    color: white;
+}
+
+/* INPUT STYLING */
+
+input{
+    width: 65%;
+    padding: 18px;
+    border-radius: 15px;
+}
+
+/* ADD-BTN STYLING */
+
+.styled-add-btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #DC3545;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+}
+.styled-add-btn::before {
+    font-size: 20px;
+    color: #fff;
+}
+
+/* DEL-BTN STYLING */
+
+.styled-del-btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #DC3545;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.styled-del-btn::before {
+    font-size: 20px;
+    color: #fff;
+}

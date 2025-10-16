@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="https://imgcdn.stablediffusionweb.com/2024/3/9/5b07779d-037a-4561-80cd-44f74cd04388.jpg" type="image/x-icon">
+    <title>Todo App</title>
+  </head>
+  <body>
+
+    <h1 style="text-align: center">Todo Application</h1>
+
+    <div class="container" style="text-align: center">
+    <input placeholder="Enter Todo..." id="todoInput" type="text"/>
+
+    <br>
+    <br>
+
+    <div class="main">
+    <button class="styled-add-btn" onclick="addTodo()">Add Task</button>
+    <button class="styled-del-btn" onclick="deleteAll()" >Delete All</button>
+    </div>
+    
+    <br>
+    <br>
+
+    <ul id="list"></ul>
+   </div>
+
+<script src="app.js"></script>
+</body>
+</html>
